@@ -1,0 +1,14 @@
+abstract class WeatherApiKeys {
+  static const baseUrl = 'https://api.openweathermap.org/data/2.5';
+  static const weatherEndpoint = '/weather';
+  // TODO: Replace with your actual API key from OpenWeatherMap
+  static const apiKey = 'YOUR_API_KEY_HERE';
+
+  /// Gets the weather endpoint URL for a given city name.
+  /// 
+  /// [cityName] - The name of the city to fetch weather for.
+  static String getWeatherUrl(String cityName) {
+    return '$baseUrl$weatherEndpoint?q=$cityName&appid=$apiKey&units=imperial';
+  }
+}
+
